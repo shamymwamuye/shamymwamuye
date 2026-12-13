@@ -1,6 +1,6 @@
 # Hi, I'm Shamy 👋
 
-Field assistant at an agricultural NGO in Kenya. I hold a BSc in Mathematics (JKUAT) and I'm turning field experience into data skills: SQL, Python, Power BI, and next, machine learning.
+Field assistant at an agricultural NGO in Kenya. I hold a BSc in Mathematics (JKUAT) and I'm turning field experience intodata skills: SQL, Python, Power BI, and next, machine learning.
 
 ## 🔨 What I'm building
 - **Agricultural data project** (in progress): using data to answer questions that matter to farmers in Kenya
